@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+
+# Environments and local tools
+.venv/
+venv/
+env/
+
+# Datasets and downloaded archives
+data/
+*.tar
+*.tar.*
+*.zip
+*.xz
+
+# Experiment outputs
+experiments/**/checkpoints/
+experiments/**/log/
+experiments/**/result_eval_temp/
+experiments/**/result_recon/
+experiments/**/vis_compound/
+experiments/**/vis_single/
+experiments/**/nohup.out
+
+# Third-party helper repositories cloned during setup
+fastmoe/
+spot-diff/
+
+# Build outputs
+build/
+dist/
